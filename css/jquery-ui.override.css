@@ -1,0 +1,6 @@
+/* Override for jQuery UI overlay opacity */
+.ui-widget-overlay{
+  background: #aaa !important;
+  opacity: .3 !important;
+  filter: Alpha(Opacity=30) !important;
+}
